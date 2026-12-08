@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Data: too large for GitHub (about 1.6 GB, some files over 100 MB); kept in a separate copy (see README.md).
+# Everything in data/ is ignored except the notebooks and the README inside it.
+data/**
+!data/**/
+!data/**/*.ipynb
+!data/README.md
+old/data/
